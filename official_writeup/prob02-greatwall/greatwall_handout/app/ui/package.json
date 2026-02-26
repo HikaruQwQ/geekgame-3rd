@@ -6,7 +6,7 @@
   "author": "thezzisu",
   "dependencies": {
     "@fastify/http-proxy": "^9.2.1",
-    "@fastify/static": "^6.11.2",
+    "@fastify/static": "^9.0.0",
     "fastify": "^4.23.2",
     "puppeteer-core": "^21.3.6"
   }
